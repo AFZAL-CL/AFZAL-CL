@@ -369,6 +369,7 @@
 <rect x="838" y="110" width="13" height="13" rx="2" fill="#c6e48b" data-date="2026-12-16" data-count="2" style="animation-delay:1.57s"/>
 <rect x="838" y="126" width="13" height="13" rx="2" fill="#c6e48b" data-date="2026-12-17" data-count="5" style="animation-delay:1.59s"/>
 <rect x="838" y="142" width="13" height="13" rx="2" fill="#c6e48b" data-date="2026-12-18" data-count="5" style="animation-delay:1.60s"/>
-<rect x="838" y="158" width="13" height="13" rx="2" fill="#ebedf0" data-date="2026-12-19" data-count="0" style="animation-delay:1.62s"/>
+<rect x="838" y="158" width="13" height="13" rx="2" fill="#c6e48b" data-date="2026-12-19" data-count="1" style="animation-delay:1.62s"/>
+<rect x="854" y="62" width="13" height="13" rx="2" fill="#ebedf0" data-date="2026-12-20" data-count="0" style="animation-delay:1.56s"/>
 <style>@media (prefers-reduced-motion:no-preference) { rect[data-date] { opacity:0; animation: pop .18s ease-out forwards; } @keyframes pop { to { opacity:1; } } }</style>
 </svg>
